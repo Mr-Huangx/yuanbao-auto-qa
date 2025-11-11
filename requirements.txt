@@ -1,0 +1,6 @@
+pandas>=1.0.0
+openpyxl>=3.0.0
+playwright>=1.30.0
+tqdm>=4.60.0
+argparse
+python-dotenv
